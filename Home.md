@@ -4,10 +4,12 @@
 
 券商 | 報價 | 下單 | 餘額
 ---- | ---- | ---- | ----
-元大 |❌ | ✔ |❌
-凱基 | | |
-富邦 | | |
+元大 | ❌ | ✔ | ❌
+凱基 | ✔ | ✔ | ❌
+富邦 | ❌ | ✔ | ❌
 永豐 | | ✔ |
 群益 | ✔ | ✔ | ❌
 
 * [元大 API 下單](https://www.yuanta.com.tw/eYuanta/Securities/DigitalArea/ApiOrder?MainId=00410&C1=8d6fa61e-cbc3-45d8-b99e-3c8c6477f1ee&C2=&Level=1)
+* [凱基證券數位贏家 API](https://www.kgieworld.com.tw/service/service_3_4.aspx?findex=0&frm=15)
+* [富邦證券 API2](https://www.fubon-ebroker.com/Download/DownloadDoc)
